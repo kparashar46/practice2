@@ -1,1 +1,2 @@
 Hello, Git practice
+Welcome to your Git learning journey!~
